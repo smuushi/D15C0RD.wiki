@@ -19,4 +19,24 @@
 - index on ```[username, tag], unique: true```
   - notice that multiple users can share the same username or tag number, but only their combination of username and tag must be unique!
 
-## ```
+## ``` servers ``` 
+| column name             | data type | details | 
+| -----------             | ----------| ----    |
+| ```id``` | integer | not null, primary key|
+| ```name``` | string | not null | 
+| ```owner_id``` | integer | not null |
+| ``` created_at ```      | datetime  | not null |
+| ``` updated_at ```      | datetime  | not null |
+
+## ``` messages ``` 
+
+| column name             | data type | details | 
+| -----------             | ----------| ----    |
+| ``` id ``` | integer| not null, primary key|
+| ``` author_id ``` | integer | not null |
+| ``` content ``` | string | not null |
+| ``` context_id ``` | integer | not null |
+| ``` created_at ```      | datetime  | not null |
+| ``` updated_at ```      | datetime  | not null |
+
+- context_id refers to where the author made the message. 
