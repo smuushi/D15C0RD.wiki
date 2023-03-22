@@ -8,4 +8,28 @@
 - Users will be able to sign in, sign up, log out, and access the demo user's account. 
 - The site will render different components and allow access based on sign-in status.
 - A signed-in user will be able to view their "subscribed" servers list as well as any unread message notifications. 
-- Additionally, a signed-in user will have access to the user interface where they can manage their accounts, 
+- Additionally, a signed-in user will have access to the user interface where they can manage their accounts. Full account management and functionality will be done later, but at this stage, there should be a visible indicator for when the user is signed-in and an interface for them to log out. 
+
+## 3. Server Subscriptions (4 days)
+- A signed-in user can join different servers which will actively update their side-bar. 
+- Check available servers.
+- Create their own servers. 
+- They can also leave servers.
+
+## 4. Server Messaging (4 days)
+- The user can post messages onto a server.
+- They can also delete the messages they sent. 
+- They can update the messages they sent. 
+- They can read other messages that were sent by other users. 
+
+# Bonus Features
+
+## 5. Account Management (4 days)
+- Users can edit their account info. 
+- On the account management page, they can update their username, password, and avatar. 
+- Users can also set a custom status that other can view if they click on their profile. 
+
+## 6. Active Status (3 days)
+- Users will be updated to other users based on whether or not they are signed in. 
+- Signed-out users will be greyed out. 
+ 
