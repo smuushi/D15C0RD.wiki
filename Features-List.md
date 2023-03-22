@@ -24,12 +24,21 @@
 
 # Bonus Features
 
-## 5. Account Management (4 days)
+## 5. Direct messaging to other users (4 days)
+- Users can select others users to message them directly. 
+- Direct messages will result in notifications for the receiving users.
+- CRUD functionality for server messages will apply for these messages as well. 
+
+## 6. Account Management (4 days)
 - Users can edit their account info. 
 - On the account management page, they can update their username, password, and avatar. 
 - Users can also set a custom status that other can view if they click on their profile. 
 
-## 6. Active Status (3 days)
+## 7. Active Status (3 days)
 - Users will be updated to other users based on whether or not they are signed in. 
 - Signed-out users will be greyed out. 
  
+## 8. Message Reactions (3 days)
+- Users will be able to put reactions onto different messages. 
+- View others reactions. 
+- Delete their reactions. 
