@@ -40,3 +40,15 @@
 | ``` updated_at ```      | datetime  | not null |
 
 - context_id refers to where the author made the message. 
+
+# Some Join Tables
+
+## ``` server_subscriptions ```
+| column name             | data type | details | 
+| -----------             | ----------| ----    |
+| ``` id ``` | integer| not null, primary key|
+| ``` subscriber_id ``` | integer | not null |
+| ``` server_id ``` | integer| not null|
+| ``` created_at ```      | datetime  | not null |
+| ``` updated_at ```      | datetime  | not null |
+
