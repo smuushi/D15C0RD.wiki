@@ -3,4 +3,4 @@ Welcome to the D15C0RD wiki!
 
 # Design Documentation
 
-- 
+- [Features List](https://github.com/smuushi/D15C0RD/wiki/Features-List)
