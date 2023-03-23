@@ -19,6 +19,11 @@
 - index on ```[username, tag], unique: true```
   - notice that multiple users can share the same username or tag number, but only their combination of username and tag must be unique!
 
+### Associations 
+- `users` `has_many` `servers`
+- `users` `has_many` `messages`
+- `users` `has_many` `server_subscriptions
+
 ## ``` servers ``` 
 | column name             | data type | details | 
 | -----------             | ----------| ----    |
