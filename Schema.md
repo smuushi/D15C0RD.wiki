@@ -77,7 +77,7 @@
 ## ``` server_subscriptions ```
 | column name             | data type | details              | 
 | -----------             | ----------| ----                 |
-| ``` id ```.             | integer   | not null, primary key|
+| ``` id ```              | integer   | not null, primary key|
 | ``` subscriber_id ```   | integer   | not null, indexed    |
 | ``` server_id ```       | integer   | not null, indexed    |
 | ``` created_at ```      | datetime  | not null             |
