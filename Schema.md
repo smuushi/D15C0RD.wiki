@@ -19,12 +19,12 @@
 - index on ```[username, tag], unique: true```
   - notice that multiple users can share the same username or tag number, but only their combination of username and tag must be unique!
 
-### Direct Associations 
+#### Direct Associations 
 - `users` `has_many` `servers` as an owner.
 - `users` `has_many` `messages` as an author. 
 - `users` `has_many` `server_subscriptions` as a subscriber.
 
-## Indirect Associations
+#### Indirect Associations
 - `users` `has_many` subscribed-to servers `through` their `server_subscriptions`
 
 
