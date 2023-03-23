@@ -20,9 +20,9 @@
   - notice that multiple users can share the same username or tag number, but only their combination of username and tag must be unique!
 
 ### Associations 
-- `users` `has_many` `servers`
-- `users` `has_many` `messages`
-- `users` `has_many` `server_subscriptions`
+- `users` `has_many` `servers` as an owner.
+- `users` `has_many` `messages` as an author. 
+- `users` `has_many` `server_subscriptions` as a subscriber.
 
 ## ``` servers ``` 
 | column name             | data type | details | 
