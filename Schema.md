@@ -36,12 +36,17 @@
 | ```owner_id``` | integer | not null |
 | ``` created_at ```      | datetime  | not null |
 | ``` updated_at ```      | datetime  | not null |
+- index on `owner_id`
+- `owner_id` references `users`
 
-### Associations
+#### Direct Associations
 
 - `servers` `belongs_to` `users` as an owned server. 
-- `servers` `has many` `subscribers` as a subscribed-to server. 
-- 
+- `servers` `has_many` `subscriptions` as a subscribed-to server. 
+
+#### Indirect Associations
+
+- `servers` `has_many` `subscribers` `through` their `subscriptions`
 
 ## ``` messages ``` 
 
