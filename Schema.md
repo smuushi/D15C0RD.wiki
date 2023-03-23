@@ -17,7 +17,7 @@
 - index on ```email, unique: true```
 - index on ```session_token, unique: true```
 - index on ```[username, tag], unique: true```
-  - notice that multiple users can share the same username or tag number, but only their combination of username and tag must be unique!
+  - NOTE that multiple users can share the same username or tag number, but only their combination of username and tag must be unique!
 
 #### Direct Associations 
 - `users` `has_many` `servers` as an owner.
@@ -53,13 +53,13 @@
 | column name             | data type | details | 
 | -----------             | ----------| ----    |
 | ``` id ``` | integer| not null, primary key|
-| ``` author_id ``` | integer | not null |
+| ``` author_id ``` | integer | not null, indexed |
 | ``` content ``` | string | not null |
 | ``` context_id ``` | integer | not null |
 | ``` created_at ```      | datetime  | not null |
 | ``` updated_at ```      | datetime  | not null |
 
-- context_id refers to where the author made the message. 
+- NOTE that `context_id` refers to where the author made the message. 
 
 # Some Join Tables
 
