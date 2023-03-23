@@ -22,7 +22,7 @@
 ### Associations 
 - `users` `has_many` `servers`
 - `users` `has_many` `messages`
-- `users` `has_many` `server_subscriptions
+- `users` `has_many` `server_subscriptions`
 
 ## ``` servers ``` 
 | column name             | data type | details | 
