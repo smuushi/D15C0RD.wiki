@@ -52,10 +52,10 @@
 
 | column name             | data type | details | 
 | -----------             | ----------| ----    |
-| ``` id ``` | integer| not null, primary key|
-| ``` author_id ``` | integer | not null, indexed |
-| ``` content ``` | string | not null |
-| ``` context_id ``` | integer | not null |
+| ``` id ```              | integer| not null, primary key|
+| ``` author_id ```       | integer | not null, indexed |
+| ``` content ```         | string | not null |
+| ``` context_id ```      | integer | not null |
 | ``` created_at ```      | datetime  | not null |
 | ``` updated_at ```      | datetime  | not null |
 
