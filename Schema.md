@@ -60,15 +60,36 @@
 | ``` updated_at ```      | datetime  | not null |
 
 - NOTE that `context_id` refers to where the author made the message. 
+- Index on `context_id`
+- `context_id` refers to `servers`
+- Index on `author_id`
+- `author_id` refers to `users`
+
+
+#### Direct Associations
+
+- `messages` `belongs_to` `users` as an authored message. 
+- `messages` `belongs_to` `servers` as the message's context. 
+
 
 # Some Join Tables
 
 ## ``` server_subscriptions ```
-| column name             | data type | details | 
-| -----------             | ----------| ----    |
-| ``` id ``` | integer| not null, primary key|
-| ``` subscriber_id ``` | integer | not null |
-| ``` server_id ``` | integer| not null|
-| ``` created_at ```      | datetime  | not null |
-| ``` updated_at ```      | datetime  | not null |
+| column name             | data type | details              | 
+| -----------             | ----------| ----                 |
+| ``` id ```.             | integer   | not null, primary key|
+| ``` subscriber_id ```   | integer   | not null, indexed    |
+| ``` server_id ```       | integer   | not null, indexed    |
+| ``` created_at ```      | datetime  | not null             |
+| ``` updated_at ```      | datetime  | not null             |
+
+- Index on `subscriber_id`
+- `subscriber_id` refers to `users`
+- Index on `server_id`
+- `server_id` refers to `servers`
+
+#### Direct Associations
+
+- `server_subscriptions` `belongs_to` `users`
+- `server_subscriptions` `belongs_to` `servers`
 
