@@ -19,7 +19,7 @@
                 tag: 8104,
                 email: "jupiter@who.com"
             }
-        },
+            },
 
 
 		servers: {
