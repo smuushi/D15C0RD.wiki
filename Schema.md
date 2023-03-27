@@ -48,6 +48,29 @@
 
 - `servers` `has_many` `subscribers` `through` their `subscriptions`
 
+## `private_accords`
+
+| column name             | data type | details | 
+| -----------             | ----------| ----    |
+| ```id``` | integer | not null, primary key|
+| ```first_user_id``` | integer | not null | 
+| ```second_user_id``` | integer | not null |
+| ``` created_at ```      | datetime  | not null |
+| ``` updated_at ```      | datetime  | not null |
+
+- index on `first_user_id`
+- `first_user_id` references `users`
+
+- index on `second_user_id`
+- `second_user_id` references `users`
+
+- index on ```[first_user_id, second_user_id], unique: true```
+
+
+
+
+
+
 ## ``` messages ``` 
 
 | column name             | data type | details | 
