@@ -95,6 +95,30 @@
 - `messages` `belongs_to` `servers` as the message's context. 
 
 
+## ``` private_messages ``` 
+
+| column name             | data type | details | 
+| -----------             | ----------| ----    |
+| ``` id ```              | integer| not null, primary key|
+| ``` author_id ```       | integer | not null, indexed |
+| ``` content ```         | string | not null |
+| ``` convo_id ```      | integer | not null |
+| ``` created_at ```      | datetime  | not null |
+| ``` updated_at ```      | datetime  | not null |
+
+- NOTE that `context_id` refers to where the author made the message. 
+- Index on `convo_id`
+- `context_id` refers to `convos`
+- Index on `author_id`
+- `author_id` refers to `users`
+
+
+#### Direct Associations
+
+- `messages` `belongs_to` `users` as an authored message. 
+- `messages` `belongs_to` `servers` as the message's context. 
+
+
 # Some Join Tables
 
 ## ``` server_subscriptions ```
