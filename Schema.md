@@ -48,7 +48,7 @@
 
 - `servers` `has_many` `subscribers` `through` their `subscriptions`
 
-## `private_accords`
+## `private_convos`
 
 | column name             | data type | details | 
 | -----------             | ----------| ----    |
