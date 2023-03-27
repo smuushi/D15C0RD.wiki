@@ -53,8 +53,8 @@
 | column name             | data type | details | 
 | -----------             | ----------| ----    |
 | ```id``` | integer | not null, primary key|
-| ```first_user_id``` | integer | not null | 
-| ```second_user_id``` | integer | not null |
+| ```first_user_id``` | integer | not null, indexed| 
+| ```second_user_id``` | integer | not null, indexed |
 | ``` created_at ```      | datetime  | not null |
 | ``` updated_at ```      | datetime  | not null |
 
