@@ -1,6 +1,6 @@
 
 
-`{
+{
 	entities: {
 		users: {
             1: {
@@ -8,7 +8,6 @@
                 username: "papaya",
                 tag: 1234, 
                 email: "holymoly@gmail.com"
-
             },
             2: {
                 id: 2, 
@@ -112,4 +111,4 @@
 		userErrors: [],
 		sessionErrors: [],
 	}
-}`
+}
