@@ -106,7 +106,7 @@
 | ``` created_at ```      | datetime  | not null |
 | ``` updated_at ```      | datetime  | not null |
 
-- NOTE that `context_id` refers to where the author made the message. 
+- NOTE that `convo_id` refers to where the author made the message. 
 - Index on `convo_id`
 - `context_id` refers to `convos`
 - Index on `author_id`
