@@ -1,4 +1,4 @@
-{
+`{
 	entities: {
 		users: {
             1: {
@@ -110,4 +110,4 @@
 		userErrors: [],
 		sessionErrors: [],
 	}
-}
+}`
