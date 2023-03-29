@@ -44,3 +44,8 @@
 - POST to `api/private_messages` to create a new message `#create` websocket here maybe.. 
 - PATCH to `api/private_messages/:id` to update a message `#update`
 - DELETE to `api/private_messages/:id` to delete a message `#destroy`
+
+### `server_subscriptions`
+
+- POST to `api/server_subscriptions` for a user to join a new server `#create`
+- DELETE to `api/server_subscriptions/:id` for a user to leave a server `#destroy`
