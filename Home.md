@@ -8,3 +8,5 @@ Welcome to the D15C0RD wiki!
 - [Schema](https://github.com/smuushi/D15C0RD/wiki/Schema)
 
 - [Sample State](https://github.com/smuushi/D15C0RD/wiki/Sample-State)
+
+- [Backend Routes](https://github.com/smuushi/D15C0RD/wiki/Backend-Routes)
