@@ -3,7 +3,7 @@
 ### `users`
 
 - GET to `api/users` for all users api `#index`
-- GET to `api/user/:id` for a specific user info `#show`
+- GET to `api/users/:id` for a specific user info `#show`
 - POST to `api/users` for sign up/user creation `#create`
 - PATCH to `api/users/:id` for updating a user's info like their username, email, or tag `#update`
 - DELETE to `api/users/:id` for deleting a user account `#destroy`
@@ -37,4 +37,10 @@
 - PATCH to `api/messages/:id` to update a message `#update`
 - DELETE to `api/messages/:id` to delete a message `#destroy`
 
-### `pri
+### `private_messages`
+
+- GET to `api/private_messages` to get all messages `#index`
+- GET to `api/private_messages/:id` to get a specific message `#show`
+- POST to `api/private_messages` to create a new message `#create` websocket here maybe.. 
+- PATCH to `api/private_messages/:id` to update a message `#update`
+- DELETE to `api/private_messages/:id` to delete a message `#destroy`
