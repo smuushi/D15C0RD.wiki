@@ -14,7 +14,7 @@
 - POST to `api/session` to sign in `#create`
 - DELETE to `api/session` to log out `#destroy`
 
-### `servers
+### `servers`
 
 - GET to `api/servers` to return a collection of servers `#index`
 - GET to `api/servers/:id` for a specific server api `#show`
@@ -22,4 +22,19 @@
 - PATCH `api/servers/:id` to update a server info `#update`
 - DELETE `api/servers/:id` to delete a server `#destroy`
 
-###
+### `private_convos`
+
+- GET to `api/private_convos` to return private convos api `#index`
+- GET to `api/private_convos/:id` to return a specific private convo `#show`
+- POST to `api/private_convos` to create a new DMs between two users `#create`
+- DELETE to `api/private_convos/:id` to delete a private message space `#destroy`
+
+### `messages`
+
+- GET to `api/messages` to get all messages `#index`
+- GET to `api/messages/:id` to get a specific message `#show`
+- POST to `api/messages` to create a new message `#create` websocket here maybe.. 
+- PATCH to `api/messages/:id` to update a message `#update`
+- DELETE to `api/messages/:id` to delete a message `#destroy`
+
+### `pri
