@@ -100,14 +100,14 @@
                     serverId: 2
                 }
 	    },
-	session: {
+	    session: {
 		loggedInId: 1
 	    },
-	ui: {
+	    ui: {
 		modalOpen: true
 	    },
-	errors: {
+	    errors: {
 		userErrors: [],
 		sessionErrors: [],
 	    }
-}`
+    }
