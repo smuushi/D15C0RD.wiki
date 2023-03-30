@@ -34,7 +34,7 @@
             2: {
                 id: 2,
                 name: "StepppingOnLegos"
-                owner_id: 3,
+                ownerId: 3,
                 subscribers: [
                     1, 3
                 ]
@@ -57,47 +57,47 @@
         messages: {
             1: {
                 id: 1, 
-                author_id: 3, 
+                authorId: 3, 
                 content: "i'm so sick and i stepped on a lego lmao"
-                context_id: 2
+                contextId: 2
             },
             2: {
                 id: 2,
-                author_id: 2, 
+                authorId: 2, 
                 content: "rip"
-                context_id: 2
+                contextId: 2
             }
             3: {
                 id: 3,
-                author_id: 3, 
+                authorId: 3, 
                 content: "im so sad"
-                context_id: 2
+                contextId: 2
             }
         },
         privateMessages: {
             1: {
                 id: 1,
-                author_id: 3,
+                authorId: 3,
                 content: "am I talking too muich?"
-                convo_id: 2
+                convoId: 2
             }, 
             2: {
                 id: 2, 
-                author_id: 1, 
+                authorId: 1, 
                 content: "I hate people who make typos"
-                convo_id: 2
+                convoId: 2
             }
         }
         serverSubscriptions: {
             1: {
                 id: 1, 
-                subscriber_id: 3, 
-                server_id: 1, 
+                subscriberId: 3, 
+                serverId: 1, 
             }, 
             2: {
                 id: 2, 
-                subscriber_id: 1, 
-                server_id: 2
+                subscriberId: 1, 
+                serverId: 2
             }
         }
 	},
