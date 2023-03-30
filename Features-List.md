@@ -1,3 +1,9 @@
+# Description
+
+- D15C0RD is a clone of [Discord](https://discord.gg) in style and functionality.
+- Using websockets, backend/frontend interactions, and database management, D15C0RD is able to replicate Discord's user chat experience, server experience. 
+- See below for more details on how D15C0RD was created using Ruby-On-Rails and React!
+
 # Features List
 
 ## 1. High Level Planning and Hosting (0.5 days)
