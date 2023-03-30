@@ -1,5 +1,6 @@
 Welcome to the D15C0RD wiki!
 
+- [Live Link](https://discord.gg)
 
 # Design Documentation
 
