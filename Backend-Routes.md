@@ -1,5 +1,9 @@
 # Backend Routes
 
+## HTML
+
+- GET to `/` for splash page `#index` at SplashPageController
+
 ### `users`
 
 - GET to `api/users` for all users api `#index`
