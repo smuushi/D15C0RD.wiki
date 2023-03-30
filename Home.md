@@ -10,3 +10,5 @@ Welcome to the D15C0RD wiki!
 - [Sample State](https://github.com/smuushi/D15C0RD/wiki/Sample-State)
 
 - [Backend Routes](https://github.com/smuushi/D15C0RD/wiki/Backend-Routes)
+
+- [Frontend Routes](https://github.com/smuushi/D15C0RD/wiki/Frontend-Routes)
