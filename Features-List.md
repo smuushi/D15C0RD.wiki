@@ -2,6 +2,7 @@
 
 ## 1. High Level Planning and Hosting (0.5 days)
 - Getting file structure set up and planning responsibilities of each part of the app. 
+- Deployment to Render for a live available link to the app. 
 
 ## 2. Welcome/Splash Page and User Auth (4 days)
 - The root site address will direct the users to an about page for the app as well as a link for user creation. 
@@ -16,15 +17,13 @@
 - Create their own servers. 
 - They can also leave servers.
 
-## 4. Server Messaging (4 days)
+## 4. Server Messaging with websockets (4 days)
 - The user can post messages onto a server.
 - They can also delete the messages they sent. 
 - They can update the messages they sent. 
 - They can read other messages that were sent by other users. 
 
-# Bonus Features
-
-## 5. Direct messaging to other users (4 days)
+## 5. Direct messaging to other users with websockets (4 days)
 - Users can select others users to message them directly. 
 - Direct messages will result in notifications for the receiving users.
 - CRUD functionality for server messages will apply for these messages as well. 
@@ -34,11 +33,17 @@
 - On the account management page, they can update their username, password, and avatar. 
 - Users can also set a custom status that other can view if they click on their profile. 
 
-## 7. Active Status (3 days)
+## 7. Production Readme (2 days)
+- The formal document walking through the features and technology of the app. 
+
+# Bonus Features
+
+## 8. Active Status (3 days)
 - Users will be updated to other users based on whether or not they are signed in. 
 - Signed-out users will be greyed out. 
  
-## 8. Message Reactions (3 days)
+## 9. Message Reactions (3 days)
 - Users will be able to put reactions onto different messages. 
 - View others reactions. 
 - Delete their reactions. 
+
