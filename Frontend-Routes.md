@@ -2,14 +2,31 @@
 
 ### 
 - `/`
-   - `<splash />`
+   - `<Splash />`
+       - `<NavBar />`    
 - `/login`
-   - `<loginForm />`
+   - `<LoginForm />`
 - `/signup`
-   - `<signUpForm />`
+   - `<SignUpForm />`
 - `/home`
-   - `<userHomePage />` -- displaying the user's convos and servers on a lefthand nav bar
+   - `<UserHomePage />`
+      - `<ServerNavBar />`
+      - `<ConvoNavBar />`
+      - `<StatusBar />`
 - `/server/:id`
-   - `<serverPage />`
+   - `<ServerPage />`
+       - `<LocationBar />`
+       - `<MessageLog />`
+       - `<MessageForm />`
+       - `<SubscribersList />`
+       - `<StatusBar />`
+   - `<ServerNavBar />`
+
 - `/convo/:id`
-   - `<convoPage />`
+   - `<ConvoPage />`
+       - `<LocationBar />`
+       - `<MessageLog />`
+       - `<MessageForm />`
+       - `<OtherParticipantDisplay />`
+       - `<StatusBar />`
+   - `<ServerNavBar />`
