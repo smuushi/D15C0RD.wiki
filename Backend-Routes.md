@@ -4,6 +4,8 @@
 
 - GET to `/` for splash page `#index` at SplashPageController
 
+## API
+
 ### `users`
 
 - GET to `api/users` for all users api `#index`
