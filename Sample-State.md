@@ -101,7 +101,7 @@
                 }
 	    },
 	    session: {
-		loggedInId: 1
+		user: {id: 1 }
 	    },
 	    ui: {
 		modalOpen: true
