@@ -42,11 +42,29 @@
 #### Direct Associations
 
 - `servers` `belongs_to` `users` as an owned server. 
+- `servers` `has_many` `channels` as owned channels. 
 - `servers` `has_many` `subscriptions` as a subscribed-to server. 
 
 #### Indirect Associations
 
 - `servers` `has_many` `subscribers` `through` their `subscriptions`
+
+## `channels`
+
+| column name             | data type | details | 
+| -----------             | ----------| ----    |
+| ```id``` | integer | not null, primary key|
+| ```name``` | string | not null | 
+| ```server_id``` | integer | not null |
+| ``` created_at ```      | datetime  | not null |
+| ``` updated_at ```      | datetime  | not null |
+- index on `server_id`
+- `server_id` references `servers`
+
+#### Direct Associations
+
+- `channels` `belongs_to` `servers` as a channel. 
+
 
 ## `private_convos`
 
