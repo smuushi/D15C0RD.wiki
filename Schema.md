@@ -64,6 +64,7 @@
 #### Direct Associations
 
 - `channels` `belongs_to` `servers` as a channel. 
+- `channels` `has_many` `messages` as the place where messages are posted.
 
 
 ## `private_convos`
@@ -102,7 +103,7 @@
 
 - NOTE that `context_id` refers to where the author made the message. 
 - Index on `context_id`
-- `context_id` refers to `servers`
+- `context_id` refers to `channels`
 - Index on `author_id`
 - `author_id` refers to `users`
 
@@ -110,7 +111,7 @@
 #### Direct Associations
 
 - `messages` `belongs_to` `users` as an authored message. 
-- `messages` `belongs_to` `servers` as the message's context. 
+- `messages` `belongs_to` `channels` as the message's context. 
 
 
 ## ``` private_messages ``` 
