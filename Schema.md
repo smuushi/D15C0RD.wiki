@@ -48,6 +48,7 @@
 #### Indirect Associations
 
 - `servers` `has_many` `subscribers` `through` their `subscriptions`
+- `servers` `has_many` `messages` `through` their `channels`
 
 ## `channels`
 
