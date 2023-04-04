@@ -23,23 +23,27 @@
 - Create their own servers. 
 - They can also leave servers.
 
-## 4. Server Messaging with websockets (4 days)
+## 4. Channel Management (..)
+- A server owner can create or delete different channels in the server. 
+- A server participant/subscriber can view the channels in a server. 
+
+## 5. Server Messaging with websockets (4 days)
 - The user can post messages onto a server.
 - They can also delete the messages they sent. 
 - They can update the messages they sent. 
 - They can read other messages that were sent by other users. 
 
-## 5. Direct messaging to other users with websockets (4 days)
+## 6. Direct messaging to other users with websockets (4 days)
 - Users can select others users to message them directly. 
 - Direct messages will result in notifications for the receiving users.
 - CRUD functionality for server messages will apply for these messages as well. 
 
-## 6. Account Management (4 days)
+## 7. Account Management (4 days)
 - Users can edit their account info. 
 - On the account management page, they can update their username, password, and avatar. 
 - Users can also set a custom status that other can view if they click on their profile. 
 
-## 7. Production Readme (2 days)
+## 8. Production Readme (2 days)
 - The formal document walking through the features and technology of the app. 
 
 # Bonus Features
