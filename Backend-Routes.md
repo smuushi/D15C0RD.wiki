@@ -55,3 +55,9 @@
 
 - POST to `api/server_subscriptions` for a user to join a new server `#create`
 - DELETE to `api/server_subscriptions/:id` for a user to leave a server `#destroy`
+
+### `invites`
+
+- GET to `api/generate_invite/server/:id` to get a new invite that grants access to a server `api/servers#invite`
+- GET to `api/get_invites/server/:id` to get an index of all the invites made `api/servers#invite_index`
+- DELETE to `api/destroy_invite/:invite_code` to delete and invalidate a particular invite `api/servers#invite_destroy`
