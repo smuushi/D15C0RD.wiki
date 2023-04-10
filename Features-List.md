@@ -23,8 +23,20 @@
 - Create their own servers. 
 - They can also leave servers.
 
+## 3.5 Server Invites (..)
+- A server owner can generate invites to send to other users to join the owner's server. 
+- Live updating the members list as people join/create new server subscriptions through websocket infrastructure. 
+- A server owner may also delete generated invites so they no longer grant access to the server. 
+
+## 3.75 Server Management
+- In addition to creating servers, users can:
+  - delete their created servers
+  - upload a server icon through AWS infrastructure
+  - update the server names
+
 ## 4. Channel Management (..)
 - A server owner can create or delete different channels in the server. 
+- A server owner can update or add a channel description.
 - A server participant/subscriber can view the channels in a server. 
 
 ## 5. Server Messaging with websockets (4 days)
